@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Sticker" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fee4d4;
+      }
+
+      .cls-2 {
+        fill: #fff6eb;
+      }
+
+      .cls-3 {
+        fill: #ddd3c7;
+      }
+
+      .cls-4 {
+        fill: #ed1c24;
+        font-family: AcuminVariableConcept, 'Acumin Variable Concept';
+        font-size: 18.8px;
+        font-variation-settings: 'wght' 194, 'wdth' 100, 'slnt' 0;
+      }
+
+      .cls-4, .cls-5 {
+        stroke: #ed1c24;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke-width: 3px;
+      }
+
+      .cls-6 {
+        fill: #394557;
+      }
+
+      .cls-7 {
+        fill: #4b596d;
+      }
+
+      .cls-8 {
+        fill: #fff;
+      }
+
+      .cls-9 {
+        letter-spacing: -.09em;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        letter-spacing: 0em;
+      }
+
+      .cls-12 {
+        letter-spacing: 0em;
+      }
+    </style>
+  </defs>
+  <g id="_6_2" data-name="6/2">
+    <rect class="cls-2" x="-.63" y=".06" width="101.33" height="99.79"/>
+    <rect class="cls-3" x="4.56" y="5.1" width="92.2" height="91.95" rx="20.18" ry="20.18"/>
+    <rect class="cls-8" x="2.83" y="3.6" width="90.81" height="90.56" rx="22.64" ry="22.64"/>
+    <rect class="cls-1" x="7.42" y="8.18" width="80.74" height="80.52" rx="19.9" ry="19.9"/>
+  </g>
+  <g>
+    <path class="cls-6" d="M22.92,73.44l54.94.5s1.5,6.49-3.83,6.83c-3.33.17-47.45.5-47.45.5,0,0-6.49-1.66-3.66-7.82Z"/>
+    <path class="cls-7" d="M30.22,57.38l7.88-.1,31.74-.4s4.66-.83,6.33,5.16c.83,5.83,1.69,11.36,1.69,11.36l-55.23-.27,2.54-13.1s.1-2.61,5.05-2.65Z"/>
+    <path class="cls-6" d="M37.04,56.8s4.52,2.13,5.14-8.32c-.35-3.01-.71-5.22-2.48-7.62-.62-1.51-5.31-7.53-.62-16.65,3.19-3.9,9.92-11.16,19.39-3.63,2.04,2.3,10.98,7.35.44,23.56-.44,1.95-.62,3.54-.27,6.82.09,1.42.18,4.43,1.95,5.67.97.53,1.64.37,1.64.37l-25.33.33h-2.14l2.28-.52Z"/>
+    <rect class="cls-5" x="17.03" y="35.06" width="67.49" height="27.66" rx="6.47" ry="6.47" transform="translate(31.25 -18.84) rotate(30)"/>
+    <text class="cls-4" transform="translate(22.67 41.9) rotate(29.04)"><tspan class="cls-10" x="0" y="0">S</tspan><tspan class="cls-9" x="10.92" y="0">T</tspan><tspan class="cls-11" x="19.43" y="0">A</tspan><tspan class="cls-12" x="31.37" y="0">M</tspan><tspan class="cls-11" x="47.53" y="0">P</tspan></text>
+  </g>
+</svg>

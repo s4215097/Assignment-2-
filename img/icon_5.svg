@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Record" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f58662;
+      }
+
+      .cls-2 {
+        fill: #fee4d4;
+      }
+
+      .cls-3 {
+        fill: #fff6eb;
+      }
+
+      .cls-4 {
+        fill: #ddd3c7;
+      }
+
+      .cls-5 {
+        fill: #fec97b;
+      }
+
+      .cls-6 {
+        fill: #394557;
+      }
+
+      .cls-7 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <rect class="cls-3" x="-.38" y="-1.21" width="101.33" height="99.79"/>
+  <rect class="cls-4" x="4.81" y="3.83" width="92.2" height="91.95" rx="20.18" ry="20.18"/>
+  <rect class="cls-7" x="3.08" y="2.33" width="90.81" height="90.56" rx="22.64" ry="22.64"/>
+  <rect class="cls-2" x="7.68" y="6.91" width="80.74" height="80.52" rx="19.9" ry="19.9"/>
+  <rect class="cls-7" x="19.69" y="17.83" width="39.4" height="47.36" rx="4.91" ry="4.91"/>
+  <rect class="cls-7" x="28.59" y="23.56" width="39.58" height="47.79" rx="4.91" ry="4.91"/>
+  <rect class="cls-7" x="37.54" y="31.7" width="39.38" height="48.4" rx="4.91" ry="4.91"/>
+  <rect class="cls-6" x="22.05" y="19.75" width="35.08" height="43.76" rx="4.91" ry="4.91"/>
+  <rect class="cls-1" x="30.58" y="25.75" width="35.08" height="43.76" rx="4.91" ry="4.91"/>
+  <rect class="cls-5" x="39.6" y="34.07" width="35.08" height="43.76" rx="4.91" ry="4.91"/>
+</svg>

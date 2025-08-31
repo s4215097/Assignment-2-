@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Mood_board" data-name="Mood board" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff6eb;
+      }
+
+      .cls-2 {
+        fill: #fdbd60;
+      }
+
+      .cls-3 {
+        fill: #fbc2aa;
+      }
+
+      .cls-4 {
+        fill: #ddd3c7;
+      }
+
+      .cls-5 {
+        fill: #dea371;
+      }
+
+      .cls-6 {
+        fill: #394557;
+      }
+
+      .cls-7 {
+        fill: #fff;
+      }
+
+      .cls-8 {
+        fill: #f37350;
+      }
+
+      .cls-9 {
+        fill: #ffefde;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-1" x=".28" y=".51" width="101.33" height="99.79"/>
+    <rect class="cls-4" x="5.47" y="5.54" width="92.2" height="91.95" rx="20.18" ry="20.18"/>
+    <rect class="cls-7" x="3.74" y="4.05" width="90.81" height="90.56" rx="22.64" ry="22.64"/>
+    <rect class="cls-9" x="8.33" y="8.63" width="80.74" height="80.52" rx="19.9" ry="19.9"/>
+  </g>
+  <g>
+    <rect class="cls-5" x="23.12" y="25.83" width="55.27" height="52.64" rx="4.05" ry="4.05"/>
+    <rect class="cls-6" x="46.72" y="37.65" width="27.44" height="26.13" rx="2.35" ry="2.35"/>
+    <rect class="cls-2" x="30.88" y="46.09" width="27.44" height="26.13" rx="2.35" ry="2.35"/>
+    <rect class="cls-8" x="28.66" y="32.92" width="13.64" height="11.16" rx="1.44" ry="1.44"/>
+    <rect class="cls-3" x="41.29" y="22.09" width="20.08" height="9.58" transform="translate(11.14 -14.86) rotate(18.44)"/>
+  </g>
+</svg>

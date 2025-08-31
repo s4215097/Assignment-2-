@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Record" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fee4d4;
+      }
+
+      .cls-2 {
+        fill: #fff6eb;
+      }
+
+      .cls-3 {
+        fill: #ddd3c7;
+      }
+
+      .cls-4 {
+        fill: #fec97b;
+      }
+
+      .cls-5 {
+        fill: #394557;
+      }
+
+      .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        fill: #f58662;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <rect class="cls-2" x="-.34" y=".67" width="101.33" height="99.79"/>
+  <rect class="cls-3" x="4.85" y="5.7" width="92.2" height="91.95" rx="20.18" ry="20.18"/>
+  <rect class="cls-6" x="3.12" y="4.21" width="90.81" height="90.56" rx="22.64" ry="22.64"/>
+  <rect class="cls-1" x="7.71" y="8.79" width="80.74" height="80.52" rx="19.9" ry="19.9"/>
+  <rect class="cls-5" x="24.97" y="21.6" width="35.08" height="43.76" rx="4.91" ry="4.91"/>
+  <rect class="cls-4" x="42.52" y="35.93" width="35.08" height="43.76" rx="4.91" ry="4.91"/>
+  <rect class="cls-7" x="33.5" y="27.61" width="35.08" height="43.76" rx="4.91" ry="4.91"/>
+</svg>

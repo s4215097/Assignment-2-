@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        filter: url(#drop-shadow-1);
+      }
+
+      .cls-2 {
+        fill: #fee4d4;
+      }
+
+      .cls-3 {
+        fill: #fff6eb;
+      }
+
+      .cls-4 {
+        fill: #ddd3c7;
+      }
+
+      .cls-5 {
+        fill: #526179;
+      }
+
+      .cls-6 {
+        fill: #394557;
+      }
+
+      .cls-7 {
+        fill: #4b596d;
+      }
+
+      .cls-8 {
+        fill: #fff;
+      }
+    </style>
+    <filter id="drop-shadow-1" x="13.32" y="7.08" width="86.88" height="95.04" filterUnits="userSpaceOnUse">
+      <feOffset dx="7" dy="7"/>
+      <feGaussianBlur result="blur" stdDeviation="5"/>
+      <feFlood flood-color="#fdfeff" flood-opacity=".75"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="all_BG" data-name="all BG">
+    <rect class="cls-3" x="-.26" y=".21" width="101.33" height="99.79"/>
+    <rect class="cls-4" x="4.93" y="5.24" width="92.2" height="91.95" rx="20.18" ry="20.18"/>
+    <rect class="cls-8" x="3.2" y="3.74" width="90.81" height="90.56" rx="22.64" ry="22.64"/>
+    <rect class="cls-2" x="7.79" y="8.32" width="80.74" height="80.52" rx="19.9" ry="19.9"/>
+  </g>
+  <g id="Sticker">
+    <g class="cls-1">
+      <path class="cls-6" d="M22.24,71.8l55.06.5s1.5,6.51-3.84,6.84c-3.34.17-47.55.5-47.55.5,0,0-6.51-1.67-3.67-7.84Z"/>
+      <path class="cls-7" d="M29.55,55.71l7.9-.1,31.81-.4s4.67-.83,6.34,5.17c.83,5.84,1.7,11.38,1.7,11.38l-55.35-.27,2.54-13.13s.1-2.62,5.06-2.65Z"/>
+      <path class="cls-6" d="M36.39,55.12s4.53,2.13,5.15-8.34c-.36-3.02-.71-5.24-2.49-7.63-.62-1.51-5.33-7.54-.62-16.69,3.2-3.91,9.94-11.18,19.44-3.64,2.04,2.31,11.01,7.37.44,23.61-.44,1.95-.62,3.55-.27,6.83.09,1.42.18,4.44,1.95,5.68.98.53,1.64.37,1.64.37l-25.39.33h-2.15l2.28-.52Z"/>
+    </g>
+    <path class="cls-5" d="M52.06,18.05s6.95,2.12,7.78,6.48c.35.71-.71,3.65-5.3.94-1.06-2,.71-3.18-3.42-4.48-.59-1.53-1.41-2.12.94-2.95Z"/>
+  </g>
+</svg>

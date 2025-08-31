@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <title >
+            My first Website
+        </title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.0/buzz.min.js"></script>
+        <style>
+            .row {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr); 
+                gap: 20px; 
+                justify-items: center; 
+                margin-top: 30px;
+            }
+        </style>
+    </head>
+    
+    <body style = "background-color: #fff6eb;">
+        <h1 style = "text-align:center; color: #5f433b;">
+            Junk Journaling
+        </h1>
+        
+    
+        
+        <div class="row">
+            <div class="image-container"><img id ="icon_1" src="img/icon_1.svg" onmouseover="this.src='img/change_1.svg';" onmouseout="this.src='img/icon_1.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_2" src="img/icon_2.svg" onmouseover="this.src='img/change_2.svg';" onmouseout="this.src='img/icon_2.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_3" src="img/icon_3.svg" onmouseover="this.src='img/change_3.svg';" onmouseout="this.src='img/icon_3.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_4" src="img/icon_4.svg" onmouseover="this.src='img/change_4.svg';" onmouseout="this.src='img/icon_4.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_5" src="img/icon_5.svg" onmouseover="this.src='img/change_5.svg';" onmouseout="this.src='img/icon_5.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_6" src="img/icon_6.svg" onmouseover="this.src='img/change_6.svg';" onmouseout="this.src='img/icon_6.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_7" src="img/icon_7.svg" onmouseover="this.src='img/change_7.svg';" onmouseout="this.src='img/icon_7.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_8" src="img/icon_8.svg" onmouseover="this.src='img/change_8.svg';" onmouseout="this.src='img/icon_8.svg';" height="200" width="200"/></div>
+            <div class="image-container"><img id ="icon_9" src="img/icon_9.svg" onmouseover="this.src='img/change_9.svg';" onmouseout="this.src='img/icon_9.svg';" height="200" width="200"/></div>
+            
+        </div>
+
+        <script>
+            var sound1 = new buzz.sound("sound/tearing_paper_01.mp3");
+            var sound2 = new buzz.sound("sound/paper_crumble.mp3");
+            var sound3 = new buzz.sound("sound/music.mp3");
+            var sound4 = new buzz.sound("sound/mix_color.mp3");
+            var sound5 = new buzz.sound("sound/layer.mp3");
+            var sound6 = new buzz.sound("sound/stamp_01.mp3");
+            var sound7 = new buzz.sound("sound/idea.mp3");
+            var sound8 = new buzz.sound("sound/pencil_write.mp3");
+            var sound9 = new buzz.sound("sound/cutting.mp3");
+            
+            
+            window.onload = function() {
+                document.getElementById('icon_1').addEventListener('click', function () {sound1.play(); });  
+                document.getElementById('icon_2').addEventListener('click', function () {sound2.play(); });
+                document.getElementById('icon_3').addEventListener('click', function () {sound3.play(); });
+                document.getElementById('icon_4').addEventListener('click', function () {sound4.play(); });  
+                document.getElementById('icon_5').addEventListener('click', function () {sound5.play(); });
+                document.getElementById('icon_6').addEventListener('click', function () {sound6.play(); });
+                document.getElementById('icon_7').addEventListener('click', function () {sound7.play(); });  
+                document.getElementById('icon_8').addEventListener('click', function () {sound8.play(); });
+                document.getElementById('icon_9').addEventListener('click', function () {sound9.play(); });
+            };
+        </script>
+
+    </body>
+
+</html>

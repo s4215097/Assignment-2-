@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="mix_color" data-name="mix color" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #6585c3;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #f26d5c;
+      }
+
+      .cls-4 {
+        fill: #fff6eb;
+      }
+
+      .cls-5 {
+        fill: #ddd3c7;
+      }
+
+      .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #fec97b;
+      }
+
+      .cls-7 {
+        fill: #ffefde;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-4" x="-.27" y="1.13" width="101.33" height="99.79"/>
+    <rect class="cls-5" x="4.92" y="6.17" width="92.2" height="91.95" rx="20.18" ry="20.18"/>
+    <rect class="cls-6" x="3.19" y="4.67" width="90.81" height="90.56" rx="22.64" ry="22.64"/>
+    <rect class="cls-7" x="7.78" y="9.25" width="80.74" height="80.52" rx="19.9" ry="19.9"/>
+  </g>
+  <circle class="cls-1" cx="35.95" cy="38.91" r="17.74"/>
+  <circle class="cls-2" cx="65.04" cy="42.5" r="17.74"/>
+  <circle class="cls-3" cx="48.12" cy="62.52" r="17.74"/>
+</svg>

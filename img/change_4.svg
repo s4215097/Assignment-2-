@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="mix_color" data-name="mix color" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #6585c3;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #f26d5c;
+      }
+
+      .cls-8 {
+        fill: #fff6eb;
+      }
+
+      .cls-9 {
+        fill: #ddd3c7;
+      }
+
+      .cls-3 {
+        fill: #6aa271;
+      }
+
+      .cls-4, .cls-10 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: #f58663;
+      }
+
+      .cls-6 {
+        fill: #9376b5;
+      }
+
+      .cls-7 {
+        fill: #fec97b;
+      }
+
+      .cls-11 {
+        fill: #ffefde;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-8" x="-1.15" y="-.45" width="101.33" height="99.79"/>
+    <rect class="cls-9" x="4.04" y="4.59" width="92.2" height="91.95" rx="20.18" ry="20.18"/>
+    <rect class="cls-10" x="2.31" y="3.09" width="90.81" height="90.56" rx="22.64" ry="22.64"/>
+    <rect class="cls-11" x="6.9" y="7.67" width="80.74" height="80.52" rx="19.9" ry="19.9"/>
+  </g>
+  <g>
+    <circle class="cls-1" cx="34.28" cy="60.31" r="18.08"/>
+    <circle class="cls-2" cx="48.09" cy="35.99" r="18.08"/>
+    <circle class="cls-7" cx="60.16" cy="60.25" r="18.08"/>
+    <ellipse class="cls-4" cx="47.47" cy="52.13" rx="4.72" ry="4.87" transform="translate(-19.68 73.64) rotate(-65.44)"/>
+    <path class="cls-6" d="M43.15,54.55s-9.97-3.72-12-12.13c4.12-.14,9.2-.55,15.86,5.36-3.12,3.47-3.86,6.76-3.86,6.76Z"/>
+    <path class="cls-5" d="M65.63,42.58s-3.77,10.87-14.1,12.51c-1.03-3.27-2.05-4.77-4.37-7.47,1.93-1.52,6.63-7.53,18.47-5.04Z"/>
+    <path class="cls-3" d="M47.26,72.5s-7.63-7.82-4.28-18.24c2.5.58,3.66,1.52,7.97.47.75,2.31,3.54,6.83-3.7,17.78Z"/>
+  </g>
+</svg>
